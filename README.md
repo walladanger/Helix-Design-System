@@ -86,3 +86,9 @@ Every component in `components/` is a family found in the codebase, with its cla
 - `color-series-1`…`5` — a validated categorical palette for comparing models, kept apart from the status colours.
 - `color-focus-ring` — a visible keyboard focus style the source left to the browser.
 - `color-scrim`, `color-on-photo` and `color-bad-fg` — surfaces and glyphs that stay legible in both themes.
+
+## Gallery
+
+See [screenshots/README.md](screenshots/README.md) for every component and screen in light and dark.
+
+![](screenshots/app-telemetry-dark.jpg)
